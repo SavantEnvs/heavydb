@@ -1,0 +1,11 @@
+project: savantenvs/heavydb
+target: fuzz_string_to_datum
+
+cmds:
+  - cmd: /mayhem/mayhem/build/bin/fuzz_string_to_datum
+    libfuzzer: true
+    timeout: 5
+
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_string_to_datum/testsuite
