@@ -1,0 +1,3 @@
+SELECT 'it''s', "col"
+FROM t	WHERE x = $$a
+b$$;

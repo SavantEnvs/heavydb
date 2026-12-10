@@ -1,0 +1,1 @@
+COPY t FROM 's3://example/*' WITH (header='true', s3_access_key='AKIA',s3_secret_key='abc');
